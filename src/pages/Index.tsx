@@ -9,6 +9,7 @@ import Testimonials from "../components/Testimonials";
 import Location from "../components/Location";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
+import Updates from "../components/Updates";
 
 const Index = () => {
   useEffect(() => {
@@ -32,6 +33,7 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Navbar />
+      <Updates />
       <Hero />
       <About />
       <Menu />
