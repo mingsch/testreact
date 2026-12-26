@@ -14,7 +14,7 @@ const CategoryHeader: React.FC<CategoryHeaderProps> = ({ category }) => {
       {getCategoryTitle(category)}
       <span className="block text-sm font-normal text-ming-red mt-1">
         All prices listed are BEFORE tax<br />
-        Prices subject to change without notice
+        Prices subject to change without notice<br />
         Fortune cookies provided upon request
       </span>
       {category === "lunchCombos" && (
