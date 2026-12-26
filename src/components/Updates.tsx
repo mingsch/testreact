@@ -3,7 +3,7 @@
 // To show it again, remove those // characters.
 // You can add more message lines inside this list if needed.
 const messages: string[] = [
-  "Updates will be posted here.",
+  "Due to the busy holiday season, orders may take longer than usual.<br>New orders may be refused when staff capacity is overloaded <b><u>without notice.<u><b><br>Holiday hours may be subject to change <b><u>without notice.<u><b> Please call for details.<br>Thank you for your understanding, happy holidays!",
 ];
 
 const Updates = () => {
