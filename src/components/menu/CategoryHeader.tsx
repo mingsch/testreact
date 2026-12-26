@@ -14,7 +14,8 @@ const CategoryHeader: React.FC<CategoryHeaderProps> = ({ category }) => {
       {getCategoryTitle(category)}
       <span className="block text-sm font-normal text-ming-red mt-1">
         All prices listed are BEFORE tax<br />
-        Prices subject to changes
+        Prices subject to change without notice
+        Fortune cookies provided upon request
       </span>
       {category === "lunchCombos" && (
         <span className="block text-sm font-normal text-ming-red mt-1">
@@ -31,11 +32,11 @@ const CategoryHeader: React.FC<CategoryHeaderProps> = ({ category }) => {
         <span className="block text-sm font-normal text-ming-red mt-1 flex items-center justify-center">
           <Flame className="inline-block h-4 w-4 mr-1 text-red-600" /> In Red Means Hot &amp; Spicy
         </span>
-      )}
-      {category === "dinners" && (
-        <span className="block text-sm font-normal text-ming-red mt-1">
-          Fortune cookies given upon request.
-        </span>
+//      )}
+//      {category === "dinners" && (
+//        <span className="block text-sm font-normal text-ming-red mt-1">
+//          Fortune cookies given upon request.
+//        </span>
       )}
     </h3>
   );
